@@ -1,0 +1,16 @@
+[
+  { "id": 1, "url": "public/images/gif1.gif", "hoverUrl": "public/images/img1.jpg" },
+  { "id": 2, "url": "public/images/gif2.gif", "hoverUrl": "public/images/img2.jpg" },
+  { "id": 3, "url": "public/images/gif3.gif", "hoverUrl": "public/images/img3.jpg" },
+  { "id": 4, "url": "public/images/gif4.gif", "hoverUrl": "public/images/img4.jpg" },
+  { "id": 5, "url": "public/images/gif5.gif", "hoverUrl": "public/images/img5.jpg" },
+  { "id": 6, "url": "public/images/gif6.gif", "hoverUrl": "public/images/img6.jpg" },
+  { "id": 7, "url": "public/images/gif8.gif", "hoverUrl": "public/images/img8.jpg" },
+  { "id": 8, "url": "public/images/gif9.gif", "hoverUrl": "public/images/img9.jpg" },
+  { "id": 9, "url": "public/images/gif10.gif", "hoverUrl": "public/images/img10.jpg" },
+  { "id": 10, "url": "public/images/gif12.gif", "hoverUrl": "public/images/img12.jpg" },
+  { "id": 11, "url": "public/images/gif13.gif", "hoverUrl": "public/images/img13.jpg" },
+  { "id": 12, "url": "public/images/gif15.gif", "hoverUrl": "public/images/img15.jpg" },
+  { "id": 13, "url": "public/images/gif17.gif", "hoverUrl": "public/images/img17.jpg" },
+  { "id": 14, "url": "public/images/gif18.gif", "hoverUrl": "public/images/img18.jpg" }
+]
